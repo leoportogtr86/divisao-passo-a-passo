@@ -1,5 +1,7 @@
 # Divisão, passo a passo
 
+**Site no GitHub Pages:** [Abrir Divisão, passo a passo](https://leoportogtr86.github.io/divisao-passo-a-passo/)
+
 Aprenda divisão na chave com explicações e casas decimais.
 
 [Visitar o site publicado](https://divisao-passo-a-passo.leoporto.chatgpt.site)
